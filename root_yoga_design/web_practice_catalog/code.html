@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;0,900;1,400;1,700&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#382d16",
+                    "surface-variant": "#e5e2dd",
+                    "surface-container": "#f0ede8",
+                    "outline-variant": "#d3c3bb",
+                    "secondary-fixed-dim": "#b9cda4",
+                    "on-error-container": "#93000a",
+                    "surface-dim": "#dcdad5",
+                    "on-tertiary": "#ffffff",
+                    "on-background": "#1c1c19",
+                    "inverse-primary": "#e7bea5",
+                    "primary-fixed-dim": "#e7bea5",
+                    "on-tertiary-fixed-variant": "#52452c",
+                    "on-secondary-container": "#576846",
+                    "tertiary-container": "#50432a",
+                    "primary-fixed": "#ffdcc6",
+                    "on-error": "#ffffff",
+                    "on-secondary-fixed-variant": "#3b4c2c",
+                    "tertiary-fixed-dim": "#d7c4a3",
+                    "primary": "#412817",
+                    "surface-tint": "#775843",
+                    "surface-container-highest": "#e5e2dd",
+                    "surface": "#fcf9f4",
+                    "secondary": "#526442",
+                    "inverse-on-surface": "#f3f0eb",
+                    "on-tertiary-container": "#c2b090",
+                    "on-primary": "#ffffff",
+                    "inverse-surface": "#31302d",
+                    "on-primary-fixed-variant": "#5d412d",
+                    "error-container": "#ffdad6",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-bright": "#fcf9f4",
+                    "secondary-container": "#d2e6bc",
+                    "background": "#fcf9f4",
+                    "on-secondary": "#ffffff",
+                    "surface-container-low": "#f6f3ee",
+                    "outline": "#82746d",
+                    "tertiary-fixed": "#f4e0be",
+                    "error": "#ba1a1a",
+                    "on-surface-variant": "#50453e",
+                    "on-surface": "#1c1c19",
+                    "on-primary-container": "#d1aa91",
+                    "on-primary-fixed": "#2c1607",
+                    "secondary-fixed": "#d5e9bf",
+                    "primary-container": "#5a3e2b",
+                    "on-secondary-fixed": "#111f05",
+                    "surface-container-high": "#ebe8e3",
+                    "on-tertiary-fixed": "#241a05"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        .font-serif { font-family: 'Noto Serif', serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar -->
+<header class="w-full top-0 sticky z-50 bg-[#fcf9f4] dark:bg-[#1c1c19] transition-all duration-300">
+<div class="flex justify-between items-center w-full px-12 py-6 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-8">
+<a class="text-2xl font-serif font-bold text-[#412817] dark:text-[#fcf9f4] italic" href="#">Root Yoga</a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-serif text-lg tracking-tight text-[#5a3e2b] dark:text-[#d3c3bb] opacity-80 hover:text-[#412817] dark:hover:text-[#ffffff] transition-colors duration-300" href="#">Home</a>
+<a class="font-serif text-lg tracking-tight text-[#412817] dark:text-[#ffffff] border-b-2 border-[#412817] dark:border-[#fcf9f4] pb-1 font-bold transition-colors duration-300" href="#">Practice</a>
+<a class="font-serif text-lg tracking-tight text-[#5a3e2b] dark:text-[#d3c3bb] opacity-80 hover:text-[#412817] dark:hover:text-[#ffffff] transition-colors duration-300" href="#">Recipes</a>
+<a class="font-serif text-lg tracking-tight text-[#5a3e2b] dark:text-[#d3c3bb] opacity-80 hover:text-[#412817] dark:hover:text-[#ffffff] transition-colors duration-300" href="#">Profile</a>
+</nav>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden lg:flex items-center bg-surface-container-high px-4 py-2 rounded-full">
+<span class="material-symbols-outlined text-primary text-sm mr-2">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm font-label text-on-surface w-48" placeholder="Search practices..." type="text"/>
+</div>
+<button class="material-symbols-outlined text-[#412817] dark:text-[#fcf9f4] text-2xl hover:opacity-70 transition-opacity">settings</button>
+<div class="w-10 h-10 rounded-full overflow-hidden border border-outline-variant">
+<img alt="User profile photo" data-alt="close-up portrait of a woman with a serene expression, soft natural side lighting, earthy background tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjICb8l1mq28AKaNJpFdcY3jLH49ex8REgkx4PS2ThEQxNh6NQJybcKoOT0jkRiQYg030oBSG3l4ujecNUJivq9vCv0LevGLwHjos5I6NbA5rpXKf6ngjnCtqVLNOAE_yyc7RLK5UXrXMqFfoJW8TTmiWy2hMiCzy4C44HF365CjxLbAwdjrTv4ghn20QiL3vM_3b_8mITOdgb_f8ul8NfSOk8RwKN-93l3IB080kpGRKEmRy3R1v2yGyvHkj97PNG82a_ND-uf24U"/>
+</div>
+</div>
+</div>
+</header>
+<main class="max-w-screen-2xl mx-auto px-6 md:px-12 py-12">
+<!-- Hero Section -->
+<section class="mb-16">
+<div class="flex flex-col md:flex-row gap-12 items-end">
+<div class="max-w-2xl">
+<span class="font-label text-secondary font-semibold uppercase tracking-widest text-xs mb-4 block">The Catalog</span>
+<h1 class="text-5xl md:text-7xl font-serif text-primary leading-tight font-black mb-6">Return to your <br/><span class="italic">natural rhythm.</span></h1>
+<p class="text-on-surface-variant text-lg max-w-lg leading-relaxed">Browse our editorial collection of curated practices, designed to ground your spirit and strengthen your vessel.</p>
+</div>
+<div class="flex-1 hidden lg:block pb-4">
+<div class="h-[2px] bg-outline-variant w-full opacity-30"></div>
+</div>
+</div>
+</section>
+<!-- Catalog Layout -->
+<div class="flex flex-col lg:flex-row gap-12">
+<!-- Filters Sidebar -->
+<aside class="w-full lg:w-64 space-y-10">
+<div class="space-y-6">
+<div>
+<h3 class="font-serif text-xl text-primary font-bold mb-4">Focus</h3>
+<div class="flex flex-wrap gap-2">
+<button class="px-4 py-1.5 rounded-full bg-secondary-container text-on-secondary-container text-sm font-medium">All</button>
+<button class="px-4 py-1.5 rounded-full bg-surface-container-high text-on-surface-variant text-sm hover:bg-outline-variant transition-colors">Back</button>
+<button class="px-4 py-1.5 rounded-full bg-surface-container-high text-on-surface-variant text-sm hover:bg-outline-variant transition-colors">Pelvis</button>
+<button class="px-4 py-1.5 rounded-full bg-surface-container-high text-on-surface-variant text-sm hover:bg-outline-variant transition-colors">Relaxation</button>
+</div>
+</div>
+<div>
+<h3 class="font-serif text-xl text-primary font-bold mb-4">Level</h3>
+<div class="space-y-3">
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded-sm border-outline-variant text-primary focus:ring-primary h-4 w-4" type="checkbox"/>
+<span class="text-on-surface-variant group-hover:text-primary transition-colors">Foundation</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded-sm border-outline-variant text-primary focus:ring-primary h-4 w-4" type="checkbox"/>
+<span class="text-on-surface-variant group-hover:text-primary transition-colors">Intermediate</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded-sm border-outline-variant text-primary focus:ring-primary h-4 w-4" type="checkbox"/>
+<span class="text-on-surface-variant group-hover:text-primary transition-colors">Advanced</span>
+</label>
+</div>
+</div>
+<div>
+<h3 class="font-serif text-xl text-primary font-bold mb-4">Duration</h3>
+<div class="space-y-3">
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="border-outline-variant text-primary focus:ring-primary h-4 w-4" name="duration" type="radio"/>
+<span class="text-on-surface-variant group-hover:text-primary transition-colors">Under 15 min</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="border-outline-variant text-primary focus:ring-primary h-4 w-4" name="duration" type="radio"/>
+<span class="text-on-surface-variant group-hover:text-primary transition-colors">15 - 45 min</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="border-outline-variant text-primary focus:ring-primary h-4 w-4" name="duration" type="radio"/>
+<span class="text-on-surface-variant group-hover:text-primary transition-colors">45+ min</span>
+</label>
+</div>
+</div>
+<div>
+<h3 class="font-serif text-xl text-primary font-bold mb-4">Style</h3>
+<div class="flex flex-col gap-2">
+<button class="text-left text-on-surface-variant hover:text-primary transition-colors py-1 flex items-center justify-between">
+<span>Hatha</span>
+<span class="text-xs opacity-50">12</span>
+</button>
+<button class="text-left text-on-surface-variant hover:text-primary transition-colors py-1 flex items-center justify-between">
+<span>Vinyasa</span>
+<span class="text-xs opacity-50">24</span>
+</button>
+<button class="text-left text-on-surface-variant hover:text-primary transition-colors py-1 flex items-center justify-between">
+<span>Restorative</span>
+<span class="text-xs opacity-50">8</span>
+</button>
+<button class="text-left text-on-surface-variant hover:text-primary transition-colors py-1 flex items-center justify-between">
+<span>Yin</span>
+<span class="text-xs opacity-50">15</span>
+</button>
+</div>
+</div>
+</div>
+</aside>
+<!-- Grid Content -->
+<div class="flex-1">
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+<!-- Practice Card 1 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[4/5] rounded-xl overflow-hidden mb-5 bg-surface-container shadow-sm group-hover:shadow-lg transition-all duration-500">
+<img alt="Hatha Yoga" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="serene woman practicing yoga in a sunlit wooden studio, warm morning light, soft atmospheric perspective" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC56se8pZdmSRXeXgFwhFoN_ad_ldkJ90wcbT6S_1eCYB2NWBdN37OuOXBNhVrrV0gJbRk28HMmZGZAxnBBgc-WTxyW-nSwyRNvsMhrHgHYdV35RuErdGwSl9mcb7-bsrUH5MdCn3Rh9lHxPLFMRe-RVAAmdBh_jlOdJltRWWdE5k_Rjmq2uK5VdLMUzDwRqm41X4mTSg6d4uzOqUaUaIAQHVgctPImBI4KjaBDd8ZQZl4dVLg0nO62LmmA5P3hQmvwNTU1DJE5z6_I"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+<div class="absolute top-4 right-4 bg-surface/90 backdrop-blur-md px-3 py-1 rounded-full text-[10px] font-bold tracking-widest uppercase text-primary">New</div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between items-start">
+<h3 class="font-serif text-2xl text-primary font-bold group-hover:text-secondary transition-colors leading-tight">Rooted Strength Hatha</h3>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-xs text-on-tertiary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold text-primary">4.9</span>
+</div>
+</div>
+<p class="text-sm text-on-surface-variant line-clamp-2">A foundational practice focusing on grounding asanas and deep diaphragmatic breathing.</p>
+<div class="flex items-center gap-4 pt-2">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-secondary">schedule</span>
+<span class="text-xs font-semibold text-on-surface-variant uppercase tracking-tighter">45 MIN</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-secondary">signal_cellular_alt</span>
+<span class="text-xs font-semibold text-on-surface-variant uppercase tracking-tighter">FOUNDATION</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Practice Card 2 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[4/5] rounded-xl overflow-hidden mb-5 bg-surface-container shadow-sm group-hover:shadow-lg transition-all duration-500">
+<img alt="Flow Yoga" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="close up of yoga practitioner hands in a peaceful pose, soft focus background of a zen garden, muted earthy greens and browns" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmYQomjY5FTspFPqrIoUND7a424QdO0cC0jm0_dyNGyVHeq3174UY6nMpgQqitWQ4hNuZWctpKAXIBTif0_Ufup1zdBWzHzaFbvSD3J51q_leHykIbNrzHtoa-cu0TDK3kx4ZBShwFMhfL1bYvY9vcn7k5NhcpJ7u3Cy-oRdNYMcQApCTfBSIjg_oGe2JEGEmho8cCfqldmo2Y2Z8OJCoN_FN7QqfBwzUArlEAEeN5ty-lg5AXSLNpn8AnijwrsgrC-3KzdEkTW4Ei"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between items-start">
+<h3 class="font-serif text-2xl text-primary font-bold group-hover:text-secondary transition-colors leading-tight">Vinyasa Breath Flow</h3>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-xs text-on-tertiary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold text-primary">4.8</span>
+</div>
+</div>
+<p class="text-sm text-on-surface-variant line-clamp-2">Synchronize movement with breath in this continuous flow designed to build heat and focus.</p>
+<div class="flex items-center gap-4 pt-2">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-secondary">schedule</span>
+<span class="text-xs font-semibold text-on-surface-variant uppercase tracking-tighter">30 MIN</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-secondary">signal_cellular_alt</span>
+<span class="text-xs font-semibold text-on-surface-variant uppercase tracking-tighter">INTERMEDIATE</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Practice Card 3 -->
+<div class="group cursor-pointer lg:col-span-1 md:col-span-2 xl:col-span-1">
+<div class="relative aspect-[4/5] rounded-xl overflow-hidden mb-5 bg-surface-container shadow-sm group-hover:shadow-lg transition-all duration-500">
+<img alt="Restorative" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="person reclining in a restorative yoga pose with organic cotton bolsters, dim moody lighting, textures of linen and wood" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAid6RAZmMtN5EDVdzVE0aGELk1qpgtdSC5T3PSX8nPFrkhjzcEVKl0GtLijxLZ9p9H8ECUQRSokDUiOEyJMbgXK1NHLucS6KDEcFXrIaBqBnjoQsQUJd6d__EGiIm9bXN6ZmgkBQyVqg77Bmhb5zJ-Ek0Aoq4e3IGHKMxafdX747whJbFRPlPsvb_o9icWzUHgJ2bnXU98RMYuAmDO2ixLxoDgnZB2Sdz48uawVOYeCJFiV9he6za0xHtrq0tvd1oNMpjGzwg4A-w6"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between items-start">
+<h3 class="font-serif text-2xl text-primary font-bold group-hover:text-secondary transition-colors leading-tight">Lunar Restoration</h3>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-xs text-on-tertiary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold text-primary">5.0</span>
+</div>
+</div>
+<p class="text-sm text-on-surface-variant line-clamp-2">A gentle series using props to support the body, perfect for deep nervous system relaxation.</p>
+<div class="flex items-center gap-4 pt-2">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-secondary">schedule</span>
+<span class="text-xs font-semibold text-on-surface-variant uppercase tracking-tighter">60 MIN</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-secondary">signal_cellular_alt</span>
+<span class="text-xs font-semibold text-on-surface-variant uppercase tracking-tighter">ALL LEVELS</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Practice Card 4 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[4/5] rounded-xl overflow-hidden mb-5 bg-surface-container shadow-sm group-hover:shadow-lg transition-all duration-500">
+<img alt="Core Yoga" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="man performing an advanced arm balance yoga pose on a neutral background, athletic lighting, showing muscle definition and focus" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmn_cR0XYdOm1JNCJitwXUUWpARrg5mYArDx1fCn9Z8U9Q-_sslXcLh0XWJEvKpdXRtaDlcA-ulBrDGGFI5dqZqhMfUsRxjsiMsp3vfiMvc2if_XxsUaDhe7d9zOBNbnEZy2RYGHZvTz9QY2vYP0T0igO9JTq7YH46OXu4IDdbtQSZPzX3lD9RDJVXx6YAPKKJI7McfxYl2tzXplwpR8VwOH0VqDkCgYKsDVbdOrE1keQ2Zya1ONUPqUWsGIsvEhr4vQfFT7Sj9jzk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between items-start">
+<h3 class="font-serif text-2xl text-primary font-bold group-hover:text-secondary transition-colors leading-tight">Earthen Core Strength</h3>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-xs text-on-tertiary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold text-primary">4.7</span>
+</div>
+</div>
+<p class="text-sm text-on-surface-variant line-clamp-2">Intense focus on stability and core engagement to build functional physical power.</p>
+<div class="flex items-center gap-4 pt-2">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-secondary">schedule</span>
+<span class="text-xs font-semibold text-on-surface-variant uppercase tracking-tighter">20 MIN</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-secondary">signal_cellular_alt</span>
+<span class="text-xs font-semibold text-on-surface-variant uppercase tracking-tighter">ADVANCED</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Practice Card 5 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[4/5] rounded-xl overflow-hidden mb-5 bg-surface-container shadow-sm group-hover:shadow-lg transition-all duration-500">
+<img alt="Yin Yoga" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="candlelit yoga studio interior with soft mats and natural materials, peaceful and quiet atmosphere, warm orange glow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjQ_QuwIh6FDIbtACY4Lh_S_DnTohftBKQ7T9WsRxyxLyce_dICeqCGAUFzWpS7AKEA_FYIfzamhxED7oB2oTh6cv42epJxa5ZQGflgeKe-wg87Stp7XmU66kersUEEzdyK-J7XTyelDoV6rJx03QS2GEwi-HOmSAMuSqRMAggf7h_47x7IYNb8PMi3OJQWeb-ub2tMAGBTIUjfV2kntleEvTy_dpJtU0KVdzdvjlwLtBXM7hUhFQ0LcAr06XPgiKFBGueHqyF70uI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between items-start">
+<h3 class="font-serif text-2xl text-primary font-bold group-hover:text-secondary transition-colors leading-tight">Deep Tissue Yin</h3>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-xs text-on-tertiary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold text-primary">4.9</span>
+</div>
+</div>
+<p class="text-sm text-on-surface-variant line-clamp-2">Long-held floor poses targeting connective tissue and increasing joint mobility.</p>
+<div class="flex items-center gap-4 pt-2">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-secondary">schedule</span>
+<span class="text-xs font-semibold text-on-surface-variant uppercase tracking-tighter">75 MIN</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-secondary">signal_cellular_alt</span>
+<span class="text-xs font-semibold text-on-surface-variant uppercase tracking-tighter">INTERMEDIATE</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Practice Card 6 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[4/5] rounded-xl overflow-hidden mb-5 bg-surface-container shadow-sm group-hover:shadow-lg transition-all duration-500">
+<img alt="Morning Sun" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="morning sun rays filtering through a forest, creating light beams, peaceful natural landscape, morning ritual feel" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCA0xkxZDuMIEl8yKSQCMMosDBywCOvaX_hFQAE6jk9lw0LTDi7cU8u2JicD1uR09xK99eXPvZQa_ImRZq_4y7SyVSm4VB_R8X0JZhxoYBR4Oipsgu_N86c1c0RobCWtS44j3w_Tz4hZQ1dXNfuu0Bxpy5YB4-3itBVgxzohgEiSN7l_HsvDbBDrrOfhGA5Bj3FALhrlieb2tpI7YC6MBRUrgMCxkFybtOrY_3xwSMojZOCF6q36zPcTjvIaaMAcvL2pCgxhSa2-8a"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between items-start">
+<h3 class="font-serif text-2xl text-primary font-bold group-hover:text-secondary transition-colors leading-tight">Morning Sun Awakening</h3>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-xs text-on-tertiary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold text-primary">4.9</span>
+</div>
+</div>
+<p class="text-sm text-on-surface-variant line-clamp-2">Start your day with gentle spine mobility and sun salutations to wake the body.</p>
+<div class="flex items-center gap-4 pt-2">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-secondary">schedule</span>
+<span class="text-xs font-semibold text-on-surface-variant uppercase tracking-tighter">15 MIN</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-secondary">signal_cellular_alt</span>
+<span class="text-xs font-semibold text-on-surface-variant uppercase tracking-tighter">FOUNDATION</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Load More / Pagination -->
+<div class="mt-16 flex justify-center">
+<button class="bg-primary text-on-primary px-10 py-4 rounded-full font-serif text-lg hover:bg-primary-container transition-all shadow-md">
+                        Explore More Practices
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-auto bg-[#f6f3ee] dark:bg-[#151513]">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 w-full max-w-screen-2xl mx-auto">
+<div class="mb-8 md:mb-0">
+<span class="font-serif font-black text-[#412817] dark:text-[#fcf9f4] text-2xl">Root Yoga</span>
+<p class="font-serif text-sm italic text-[#412817] dark:text-[#d3c3bb] mt-2 opacity-70">A Sacred Space for Practice.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-10">
+<a class="font-serif text-sm italic text-[#412817] dark:text-[#d3c3bb] hover:underline transition-all" href="#">Journal</a>
+<a class="font-serif text-sm italic text-[#412817] dark:text-[#d3c3bb] hover:underline transition-all" href="#">Our Philosophy</a>
+<a class="font-serif text-sm italic text-[#412817] dark:text-[#d3c3bb] hover:underline transition-all" href="#">Privacy</a>
+<a class="font-serif text-sm italic text-[#412817] dark:text-[#d3c3bb] hover:underline transition-all" href="#">Terms</a>
+</div>
+<div class="mt-8 md:mt-0 text-[#412817] dark:text-[#d3c3bb] opacity-60 font-serif text-sm italic">
+                © 2024 Root Yoga.
+            </div>
+</div>
+</footer>
+</body></html>

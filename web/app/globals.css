@@ -1,0 +1,142 @@
+@import 'tailwindcss';
+
+/* Class-based dark mode */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* ── Primary: Deep Mahogany Brown ── */
+  --color-primary: #412817;
+  --color-primary-container: #5a3e2b;
+  --color-primary-fixed: #ffdcc6;
+  --color-primary-fixed-dim: #e7bea5;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #d1aa91;
+  --color-on-primary-fixed: #2c1607;
+  --color-on-primary-fixed-variant: #5d412d;
+  --color-inverse-primary: #e7bea5;
+
+  /* ── Secondary: Sage Green ── */
+  --color-secondary: #526442;
+  --color-secondary-container: #d2e6bc;
+  --color-secondary-fixed: #d5e9bf;
+  --color-secondary-fixed-dim: #b9cda4;
+  --color-on-secondary: #ffffff;
+  --color-on-secondary-container: #576846;
+  --color-on-secondary-fixed: #111f05;
+  --color-on-secondary-fixed-variant: #3b4c2c;
+
+  /* ── Tertiary: Warm Earth ── */
+  --color-tertiary: #382d16;
+  --color-tertiary-container: #50432a;
+  --color-tertiary-fixed: #f4e0be;
+  --color-tertiary-fixed-dim: #d7c4a3;
+  --color-on-tertiary: #ffffff;
+  --color-on-tertiary-container: #c2b090;
+  --color-on-tertiary-fixed: #241a05;
+  --color-on-tertiary-fixed-variant: #52452c;
+
+  /* ── Surface Hierarchy ── */
+  --color-surface: #fcf9f4;
+  --color-surface-dim: #dcdad5;
+  --color-surface-bright: #fcf9f4;
+  --color-surface-variant: #e5e2dd;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f6f3ee;
+  --color-surface-container: #f0ede8;
+  --color-surface-container-high: #ebe8e3;
+  --color-surface-container-highest: #e5e2dd;
+  --color-surface-tint: #775843;
+  --color-on-surface: #1c1c19;
+  --color-on-surface-variant: #50453e;
+  --color-inverse-surface: #31302d;
+  --color-inverse-on-surface: #f3f0eb;
+
+  /* ── Outline ── */
+  --color-outline: #82746d;
+  --color-outline-variant: #d3c3bb;
+
+  /* ── Background ── */
+  --color-background: #fcf9f4;
+  --color-on-background: #1c1c19;
+
+  /* ── Error ── */
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-on-error: #ffffff;
+  --color-on-error-container: #93000a;
+
+  /* ── Typography (CSS vars set by next/font) ── */
+  --font-sans: var(--font-manrope), system-ui, sans-serif;
+  --font-serif: var(--font-noto-serif), Georgia, serif;
+  --font-headline: var(--font-noto-serif), Georgia, serif;
+  --font-body: var(--font-manrope), system-ui, sans-serif;
+  --font-label: var(--font-manrope), system-ui, sans-serif;
+
+  /* ── Border Radius (organic, pebble-like) ── */
+  --radius: 0.25rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+  --radius-3xl: 1.5rem;
+  --radius-4xl: 2rem;
+  --radius-full: 9999px;
+}
+
+/* ── Base ── */
+@layer base {
+  body {
+    font-family: var(--font-manrope), system-ui, sans-serif;
+    background-color: #fcf9f4;
+    color: #1c1c19;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-noto-serif), Georgia, serif;
+  }
+}
+
+/* ── Utilities ── */
+@layer utilities {
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .glass-nav {
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    background: rgba(252, 249, 244, 0.85);
+  }
+
+  .line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
+
+/* ── Zen Loader breathing animation ── */
+@keyframes zen-breathe {
+  0%,
+  100% {
+    transform: scale(0.75);
+    opacity: 0.35;
+  }
+  50% {
+    transform: scale(1.25);
+    opacity: 1;
+  }
+}
+.zen-loader {
+  animation: zen-breathe 2.5s ease-in-out infinite;
+}

@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sacred Fuel - Root Yoga Recipes</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;0,900;1,400;1,700&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary": "#382d16",
+                      "surface-variant": "#e5e2dd",
+                      "surface-container": "#f0ede8",
+                      "outline-variant": "#d3c3bb",
+                      "secondary-fixed-dim": "#b9cda4",
+                      "on-error-container": "#93000a",
+                      "surface-dim": "#dcdad5",
+                      "on-tertiary": "#ffffff",
+                      "on-background": "#1c1c19",
+                      "inverse-primary": "#e7bea5",
+                      "primary-fixed-dim": "#e7bea5",
+                      "on-tertiary-fixed-variant": "#52452c",
+                      "on-secondary-container": "#576846",
+                      "tertiary-container": "#50432a",
+                      "primary-fixed": "#ffdcc6",
+                      "on-error": "#ffffff",
+                      "on-secondary-fixed-variant": "#3b4c2c",
+                      "tertiary-fixed-dim": "#d7c4a3",
+                      "primary": "#412817",
+                      "surface-tint": "#775843",
+                      "surface-container-highest": "#e5e2dd",
+                      "surface": "#fcf9f4",
+                      "secondary": "#526442",
+                      "inverse-on-surface": "#f3f0eb",
+                      "on-tertiary-container": "#c2b090",
+                      "on-primary": "#ffffff",
+                      "inverse-surface": "#31302d",
+                      "on-primary-fixed-variant": "#5d412d",
+                      "error-container": "#ffdad6",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-bright": "#fcf9f4",
+                      "secondary-container": "#d2e6bc",
+                      "background": "#fcf9f4",
+                      "on-secondary": "#ffffff",
+                      "surface-container-low": "#f6f3ee",
+                      "outline": "#82746d",
+                      "tertiary-fixed": "#f4e0be",
+                      "error": "#ba1a1a",
+                      "on-surface-variant": "#50453e",
+                      "on-surface": "#1c1c19",
+                      "on-primary-container": "#d1aa91",
+                      "on-primary-fixed": "#2c1607",
+                      "secondary-fixed": "#d5e9bf",
+                      "primary-container": "#5a3e2b",
+                      "on-secondary-fixed": "#111f05",
+                      "surface-container-high": "#ebe8e3",
+                      "on-tertiary-fixed": "#241a05"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "1.5rem",
+                      "full": "9999px"
+              },
+              "fontFamily": {
+                      "headline": ["Noto Serif"],
+                      "body": ["Manrope"],
+                      "label": ["Manrope"]
+              }
+            },
+          }
+        }
+      </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; background-color: #fcf9f4; color: #1c1c19; }
+        h1, h2, h3, .font-serif { font-family: 'Noto Serif', serif; }
+        .glass-nav {
+            backdrop-filter: blur(16px);
+            background: rgba(252, 249, 244, 0.8);
+        }
+      </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- TopNavBar -->
+<header class="w-full top-0 sticky z-50 bg-[#fcf9f4] dark:bg-[#1c1c19]">
+<div class="flex justify-between items-center w-full px-12 py-6 max-w-screen-2xl mx-auto">
+<div class="text-2xl font-serif font-bold text-[#412817] dark:text-[#fcf9f4] italic">Root Yoga</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-serif text-lg tracking-tight text-[#5a3e2b] dark:text-[#d3c3bb] opacity-80 hover:text-[#412817] dark:hover:text-[#ffffff] transition-colors duration-300" href="#">Home</a>
+<a class="font-serif text-lg tracking-tight text-[#5a3e2b] dark:text-[#d3c3bb] opacity-80 hover:text-[#412817] dark:hover:text-[#ffffff] transition-colors duration-300" href="#">Practice</a>
+<a class="font-serif text-lg tracking-tight text-[#412817] dark:text-[#ffffff] border-b-2 border-[#412817] dark:border-[#fcf9f4] pb-1 font-bold" href="#">Recipes</a>
+<a class="font-serif text-lg tracking-tight text-[#5a3e2b] dark:text-[#d3c3bb] opacity-80 hover:text-[#412817] dark:hover:text-[#ffffff] transition-colors duration-300" href="#">Profile</a>
+</nav>
+<div class="flex items-center gap-6">
+<button class="material-symbols-outlined text-[#412817] dark:text-[#fcf9f4]">search</button>
+<button class="material-symbols-outlined text-[#412817] dark:text-[#fcf9f4]">settings</button>
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-highest">
+<img alt="User profile photo" class="w-full h-full object-cover" data-alt="close-up portrait of a woman with a serene expression and natural sunlight on her face" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdFUqTzhosNo9ru9B-w_WrisrtB5nboKxwq1hPajjRv2L49eY4CnKuWkdCgW6HTz-UCPWrmWGQc0RUK2ccvUrbaLTvjfUs4-ZYmckZBccDAlSLm3BuEdh_GnUqKBtn1PjrwLrAwNhZ_uOJ_Qqd9Wkp9veV4XVhkrVnp2JgT4EYEn_jmroPyGwSHT4-gMcT3lqk_Can2qWUpTMug6AWHPTRVzT7XCSeqakBmt7kjrWxw3dG2PMnfOgTTLggVxk6CrudIDj4uWVXa_MM"/>
+</div>
+</div>
+</div>
+</header>
+<main class="min-h-screen">
+<!-- Hero Section: Sacred Fuel -->
+<section class="relative px-12 pt-20 pb-32 max-w-screen-2xl mx-auto overflow-hidden">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+<div class="md:col-span-7 z-10">
+<span class="text-secondary font-bold tracking-widest text-sm uppercase mb-4 block">Nourishment for the Soul</span>
+<h1 class="text-7xl md:text-8xl font-serif font-black text-primary leading-none mb-8 tracking-tighter">Sacred Fuel</h1>
+<p class="text-xl md:text-2xl font-body text-on-surface-variant max-w-xl leading-relaxed italic">
+                        Every meal is an extension of your practice. Explore recipes designed to ground your energy and sustain your internal fire with organic, earthen ingredients.
+                    </p>
+</div>
+<div class="md:col-span-5 relative">
+<div class="aspect-[4/5] rounded-xl overflow-hidden shadow-2xl transform rotate-2">
+<img alt="Sacred Fuel Hero" class="w-full h-full object-cover" data-alt="Top down shot of a ceramic bowl filled with vibrant seasonal grain salad with roasted squash, pomegranate seeds, and fresh herbs on a rustic linen cloth." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmBj6H37t5j6-bK0ZInFJ8Vd4XnYR7B9npUjEkCXrmI9gQoKobMmwf1wJ0KNW65TsgZyJipVo-3MBzP5vjzpeIz0HKpNk-nCdt5Fq05VJXD7cBbNnWbn74pQH0ozOcGr_1xlq7NQC_MacTCrch4r9gHj7UgzszkbR6LheZ8_vD7OnvTVwJEtBC03dTw3bCAhJuQ4LGv_V7r_G0Ti_AYuREMa323ZiAZyxGiNmFn6P87lQZIC9-5SuuJIfHsNP3-tFKMp9YCSGNYHND"/>
+</div>
+<div class="absolute -bottom-10 -left-10 w-64 h-64 bg-secondary-container rounded-full mix-blend-multiply opacity-50 blur-3xl -z-10"></div>
+</div>
+</div>
+</section>
+<!-- Categorized Grid Section -->
+<section class="bg-surface-container-low py-24 px-12">
+<div class="max-w-screen-2xl mx-auto">
+<!-- Category: Vegan -->
+<div class="mb-32">
+<div class="flex justify-between items-end mb-12 border-b border-outline-variant/20 pb-6">
+<div>
+<h2 class="text-4xl font-serif text-primary">Plant Roots</h2>
+<p class="text-on-surface-variant mt-2">Purely plant-based creations for vitality and lightness.</p>
+</div>
+<span class="text-secondary font-bold text-sm tracking-widest">VEGAN SELECTION</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+<!-- Card 1 -->
+<div class="group">
+<div class="aspect-square rounded-xl overflow-hidden mb-6 bg-surface-container-highest">
+<img alt="Vegan Buddha Bowl" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close up of a buddha bowl with edamame, shredded carrots, avocado slices, and brown rice on a matte clay plate." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfjYz23tH9ZdrIyEEEYxhDRQ_DxJP5lsX_zTtKceaDONcYVrqU3cn5uucAy5MsFcQ-oSxPZu37ojRwi24ninZH2yEm5qu62-cmkfgDaFxRetr931m1wC6EGZCvjeiNtMc6ncqQuSNnA7scoQSoKbIk9mx3yLN8vq0eNr4DdkQTQr-FhLlairIC53I9r5ayZuerhcmM2TDdPdOJhyATT-hdRAulJYilswXKovxQDOqoK7_0B12FcQ5CgOeqJsI1OmskjU9_caHQIqRd"/>
+</div>
+<div class="flex justify-between items-start mb-2">
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-bold tracking-wide">VEGAN</span>
+<div class="flex items-center text-on-surface-variant text-sm gap-1">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span>25 MIN</span>
+</div>
+</div>
+<h3 class="text-2xl font-serif text-primary group-hover:underline transition-all">Golden Turmeric Zen Bowl</h3>
+<p class="text-on-surface-variant mt-2 font-body italic text-sm">Roasted chickpeas, quinoa, and tahini drizzle.</p>
+</div>
+<!-- Card 2 -->
+<div class="group">
+<div class="aspect-square rounded-xl overflow-hidden mb-6 bg-surface-container-highest">
+<img alt="Lentil Dahl" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Traditional red lentil dahl in a dark iron pot topped with a swirl of coconut milk and fresh cilantro." src="https://lh3.googleusercontent.com/aida-public/AB6AXuADvCVUlueKWrX5rQOOEJURWGrWQOM8zInWemENt8YVdf0YqqTV5YsCE4Axeu_4KRLBKlxI-IqyCeqGADTB8xlTM_gqituHqTWNbV9KQmGovgEI7qp_6Wl4p2G2pw960vTL95MFVivn8IAIYzBxi_rZF7MIl29QBCzmL35SHFvs_2ce9OF1P_yUSDltolbB2um5laAdAoPagyNnzjfwRsyno_v4-5T_KtYMHw75Os1O8dLsbXZ6CTfHg2FKNK8rTlWeBePi_EZdZ7kU"/>
+</div>
+<div class="flex justify-between items-start mb-2">
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-bold tracking-wide">VEGAN</span>
+<div class="flex items-center text-on-surface-variant text-sm gap-1">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span>40 MIN</span>
+</div>
+</div>
+<h3 class="text-2xl font-serif text-primary group-hover:underline transition-all">Sacred Spiced Red Lentil Dahl</h3>
+<p class="text-on-surface-variant mt-2 font-body italic text-sm">Infused with ginger, cumin, and coconut cream.</p>
+</div>
+<!-- Card 3 -->
+<div class="group">
+<div class="aspect-square rounded-xl overflow-hidden mb-6 bg-surface-container-highest">
+<img alt="Smoothie Bowl" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Vibrant dragon fruit smoothie bowl topped with sliced kiwi, coconut flakes, and chia seeds in a wooden bowl." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDAZucBvuedfoOxI8GOEy4iI11j6cktS8Luo8xZvUii68RV04scZWi3JX8cDnJP10Q3lz-gS3h4Tfuxawpq9lg-fqGWd3q9X1EDiLE8Gb4GKBnXM0v5aQjloTaLh8ZQaYGOEY9wUaoPu1IwiTE_Jx_G8Z7VLR99ughnOZDlfeKBD-QUq1IXYfMbmR8DcS7ezZ-wX1SdweROX4lF7lldiMUCXy-Zpgr77d4k3pYQ--0lS6_Wjh3XVd6SD64gccmhqX8GrujDa1eEOGW"/>
+</div>
+<div class="flex justify-between items-start mb-2">
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-bold tracking-wide">VEGAN</span>
+<div class="flex items-center text-on-surface-variant text-sm gap-1">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span>10 MIN</span>
+</div>
+</div>
+<h3 class="text-2xl font-serif text-primary group-hover:underline transition-all">Morning Radiance Smoothie Bowl</h3>
+<p class="text-on-surface-variant mt-2 font-body italic text-sm">Acai, wild berries, and hemp seeds.</p>
+</div>
+</div>
+</div>
+<!-- Category: Vegetarian (Asymmetric Layout) -->
+<div class="mb-32">
+<div class="flex flex-col md:flex-row justify-between items-baseline mb-12 border-b border-outline-variant/20 pb-6 gap-4">
+<h2 class="text-4xl font-serif text-primary">Balanced Earth</h2>
+<span class="text-secondary font-bold text-sm tracking-widest">VEGETARIAN SELECTION</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12">
+<!-- Main Featured Card -->
+<div class="md:col-span-8 group">
+<div class="aspect-video rounded-xl overflow-hidden mb-6 relative">
+<img alt="Mushroom Risotto" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close up of a creamy mushroom risotto with shaved parmesan and truffle oil on a dark ceramic plate." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0AhdtBfsL3jPO5qNgjI-0fBxiw8Cll-_QXGRL-xBwT0cca_fnJ3KQu6AgUEVkr98LUQ7oVs91oiLM9F_lcEyHmenLgDQPlJCSu3rYHmwu7krDEGPNSkhaTAgq7immOv4g2BgiyjgET7J1nrHqJl4fsiK-pKMK5ywQAuUOAF3s69fz-D6ho8PPuPEdrQvJUSLjBG3iZXHm7LX3OF_0nws1yK_BcUoCZhQryhpED19kyN4QqQIv8BsoLbWNVpsnGIWHEeGos1WTIDj_"/>
+<div class="absolute top-6 left-6 flex gap-2">
+<span class="bg-surface/90 backdrop-blur px-4 py-1.5 rounded-full text-xs font-bold text-primary">VEGETARIAN</span>
+<span class="bg-surface/90 backdrop-blur px-4 py-1.5 rounded-full text-xs font-bold text-primary">GLUTEN FREE</span>
+</div>
+</div>
+<div class="flex justify-between items-end">
+<div>
+<h3 class="text-4xl font-serif text-primary mb-2">Truffled Forest Mushroom Risotto</h3>
+<p class="text-lg text-on-surface-variant font-body italic max-w-xl">A slow-cooked medley of wild mushrooms, aged parmesan, and aromatic thyme for deep grounding.</p>
+</div>
+<div class="flex items-center text-on-surface-variant gap-2 font-bold whitespace-nowrap">
+<span class="material-symbols-outlined">schedule</span>
+<span>50 MIN</span>
+</div>
+</div>
+</div>
+<!-- Side Column -->
+<div class="md:col-span-4 flex flex-col gap-12">
+<div class="group border-b border-outline-variant/20 pb-8">
+<div class="aspect-[4/3] rounded-xl overflow-hidden mb-4">
+<img alt="Egg Shakshuka" class="w-full h-full object-cover" data-alt="Classic shakshuka with poached eggs in a spicy tomato sauce, served in a rustic cast iron skillet with crusty bread." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRtbWyqhN7UYWZ_QRLQaSv0CB8q3sh2OqKptQHB7BJsWRLDqIFOezTqrLLlZdQUDgiMDy817QPx9UU7CnEZBlakESKrY-RkuukSY0-4b4zDJ_Xb5IJZM9m872wRA2PXuv-WL0GyQxILlMrMhFFoXU7siUh_MpblsVJf1f-3iMaB8m0GRdHQe987ju4UOyeGxotGKS65oSJWQ0elctvbVfffULX85BCTg6CVkRvcS3Us_2XtTR3shKkWAoELzYAXJqcNxoAgBk-60Gt"/>
+</div>
+<div class="flex justify-between text-xs font-bold text-secondary mb-1">
+<span>VEGETARIAN</span>
+<span>30 MIN</span>
+</div>
+<h4 class="text-xl font-serif text-primary">Harissa Poached Eggs</h4>
+</div>
+<div class="group border-b border-outline-variant/20 pb-8">
+<div class="aspect-[4/3] rounded-xl overflow-hidden mb-4">
+<img alt="Spinach Tart" class="w-full h-full object-cover" data-alt="Slices of a savory spinach and feta tart with a flaky golden crust on a marble cutting board." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGZxkNNX6HoFA1GoDCs_RkTnFGSd3k22Y0XC53eYS7EABBV6HbJHLWkiRZf5A1h-Yc3T1pFFBaNAA3LJflEUK2RxshCyypl1NRSmDBbbnOlrOD_lmLw51pnTRv3L1ptlpHc2USqkiBYAhNQzG1Hiu054FivyTaVYXUzsyMGiWusismjsjmG895wS5V6yu8mq-5wVrfdnOPd3uFzY8X47dhYe6BdomXDf6pydNKVHbpSB4s7PVTCGlZ8chM6qzukBfGU-h4EVfT6h40"/>
+</div>
+<div class="flex justify-between text-xs font-bold text-secondary mb-1">
+<span>VEGETARIAN</span>
+<span>45 MIN</span>
+</div>
+<h4 class="text-xl font-serif text-primary">Feta &amp; Wild Spinach Galette</h4>
+</div>
+</div>
+</div>
+</div>
+<!-- Category: Meat-based (Editorial Grid) -->
+<div>
+<div class="flex justify-between items-center mb-12 border-b border-outline-variant/20 pb-6">
+<h2 class="text-4xl font-serif text-primary">Strength &amp; Grace</h2>
+<span class="text-secondary font-bold text-sm tracking-widest">SUSTAINABLE MEAT</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<!-- Card Meat 1 -->
+<div class="bg-surface p-6 rounded-xl border border-outline-variant/10 shadow-sm hover:shadow-md transition-shadow">
+<div class="aspect-[3/4] rounded-lg overflow-hidden mb-6">
+<img alt="Salmon" class="w-full h-full object-cover" data-alt="Pan-seared wild salmon fillet with crispy skin, served with asparagus and lemon butter sauce." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRjv29CnKdaLWrTMlw8Tk_l1Lt-fOSmy-LZJu4KLsxcvFyEdtohveoULEP4_Obqt2EB9PPwdrekr_Np0mmWUTZliaj3pRvVv8yz1n4LrQV8LveCoDCN03GdlT7ZKHzpY64jiAexaMqrdY-Hr1R5PwcruMydHiiTe0Ku67flmCQUNPXrh3MOynTXZtfVmVr42AUEtmoUfcDMw8J1NuGnmVEllWAVzhHFM7iD2ceXsvY2hxhdnWbuR3njujQfZXGrSeqh3XJpRHgkIQc"/>
+</div>
+<div class="flex gap-2 mb-3">
+<span class="bg-tertiary-container/20 text-tertiary px-2 py-0.5 rounded text-[10px] font-black tracking-widest uppercase">High Protein</span>
+</div>
+<h3 class="text-lg font-serif text-primary mb-1">Wild Atlantic Salmon</h3>
+<div class="flex items-center text-on-surface-variant text-xs gap-1 opacity-70">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span>20 MIN</span>
+</div>
+</div>
+<!-- Card Meat 2 -->
+<div class="bg-surface p-6 rounded-xl border border-outline-variant/10 shadow-sm hover:shadow-md transition-shadow">
+<div class="aspect-[3/4] rounded-lg overflow-hidden mb-6">
+<img alt="Roast Chicken" class="w-full h-full object-cover" data-alt="Herbed roasted chicken breast with caramelized root vegetables on a white serving platter." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWjg1ZH_0zFfqMS8myfgS2qV518rdmpTpWQijbl8HIte4Vvx-gU4ngR-UloqwK6QPw8Slp4Xd-mETkXQz_lj7zr_ma3L2_iGKI0EYbkErP4T2YMNivMylHuNlJZFM3ELb-A2W59HS335zsSRLk-Zvh9Ckd7ly1XEw4OpMGmndItL8nt54AeHETfQUFPyq6hXfppTk_XCWHZwKC0ezrgsqAr7_S-WvpmujgzvNiHiOuI4tHLr2_D-EAPIolR42gR1E8eud5pQNqEkkf"/>
+</div>
+<div class="flex gap-2 mb-3">
+<span class="bg-tertiary-container/20 text-tertiary px-2 py-0.5 rounded text-[10px] font-black tracking-widest uppercase">Grounded</span>
+</div>
+<h3 class="text-lg font-serif text-primary mb-1">Herb-Roasted Poulet</h3>
+<div class="flex items-center text-on-surface-variant text-xs gap-1 opacity-70">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span>60 MIN</span>
+</div>
+</div>
+<!-- Card Meat 3 -->
+<div class="bg-surface p-6 rounded-xl border border-outline-variant/10 shadow-sm hover:shadow-md transition-shadow">
+<div class="aspect-[3/4] rounded-lg overflow-hidden mb-6">
+<img alt="Lamb Stew" class="w-full h-full object-cover" data-alt="Rich lamb and vegetable stew with chunks of meat and carrots in a dark bowl, steaming hot." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGNBrQ14VuHjoxP05dIQyBcKi65PUhV54J21fEeqtkdYIvVi5k4uccOMqS7EamGuQEi7JcAdz5gbqjCHoFZcvUSLBzBFIozfMVWY7FklyJe8vyrQ-5rEhAyeHybMGfsYpa6XAxjx9qPoseaNgt-KkIPpqUz3J47_SmNji7gSH3hx_-r7PoLJ3heZsvsCQgfl0oPMqrrmJDFJo8LP28iT7A9sJSOGndUGoFlBTZOlm2c-Z2rR6mzTJSwjPP-8x7MWjJoVDqFCR09fc7"/>
+</div>
+<div class="flex gap-2 mb-3">
+<span class="bg-tertiary-container/20 text-tertiary px-2 py-0.5 rounded text-[10px] font-black tracking-widest uppercase">Ancient</span>
+</div>
+<h3 class="text-lg font-serif text-primary mb-1">Slow-Cooked Lamb</h3>
+<div class="flex items-center text-on-surface-variant text-xs gap-1 opacity-70">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span>120 MIN</span>
+</div>
+</div>
+<!-- Card Meat 4 -->
+<div class="bg-surface p-6 rounded-xl border border-outline-variant/10 shadow-sm hover:shadow-md transition-shadow">
+<div class="aspect-[3/4] rounded-lg overflow-hidden mb-6">
+<img alt="Beef Stir Fry" class="w-full h-full object-cover" data-alt="Colorful beef and broccoli stir fry with sesame seeds in a black wok." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAy6RorMXR3e0H9PY0utGT6OiXh8S1WkMEiTcJjZ-wAWl7pHqt0ZWFjySlTHtQnShJccahvLxjIpJhnW3Pi9U5KPgk_RNFHa2xZWXq2Phwxd0lzQLOwz7nMln34M9IFlLhssViFXv4jDEBCsFr4m1Hufy-wmcxQc-fZ8xvgrUe2fNSIhQCWv2Hl4cnlaV56I_wyEnlFsAgWp-0aRyh1zEkOzfcjJZ34RynZpBamrjMLzIE1gH0NPC0pPSFPHSgSvTZtLueKdMKt1T7i"/>
+</div>
+<div class="flex gap-2 mb-3">
+<span class="bg-tertiary-container/20 text-tertiary px-2 py-0.5 rounded text-[10px] font-black tracking-widest uppercase">Vitality</span>
+</div>
+<h3 class="text-lg font-serif text-primary mb-1">Sesame Ginger Beef</h3>
+<div class="flex items-center text-on-surface-variant text-xs gap-1 opacity-70">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span>15 MIN</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Community Section -->
+<section class="py-24 px-12 max-w-screen-xl mx-auto text-center">
+<div class="bg-primary p-16 rounded-xl relative overflow-hidden">
+<!-- Decorative Circle -->
+<div class="absolute -top-20 -right-20 w-80 h-80 bg-primary-container rounded-full opacity-20"></div>
+<h2 class="text-4xl md:text-5xl font-serif text-on-primary mb-6">Receive Weekly Rituals</h2>
+<p class="text-on-primary/80 text-lg mb-10 max-w-2xl mx-auto font-body">Join the Root Yoga community for seasonal recipes, mindful cooking tips, and wellness journals delivered every Sunday.</p>
+<form class="flex flex-col md:flex-row gap-4 max-w-md mx-auto">
+<input class="flex-grow bg-surface-container-highest border-none rounded-xl px-6 py-4 text-primary focus:ring-2 focus:ring-secondary-container" placeholder="email@example.com" type="email"/>
+<button class="bg-secondary text-on-secondary px-8 py-4 rounded-xl font-bold hover:bg-secondary-fixed-dim transition-colors" type="submit">Subscribe</button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f6f3ee] dark:bg-[#151513] w-full mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 w-full max-w-screen-2xl mx-auto">
+<div class="mb-8 md:mb-0">
+<div class="font-serif font-black text-[#412817] dark:text-[#fcf9f4] text-xl mb-2">Root Yoga</div>
+<p class="font-serif text-sm italic text-[#412817] dark:text-[#d3c3bb]">© 2024 Root Yoga. A Sacred Space for Practice.</p>
+</div>
+<div class="flex gap-10">
+<a class="font-serif text-sm italic text-[#412817] dark:text-[#d3c3bb] hover:underline transition-all" href="#">Journal</a>
+<a class="font-serif text-sm italic text-[#412817] dark:text-[#d3c3bb] hover:underline transition-all" href="#">Our Philosophy</a>
+<a class="font-serif text-sm italic text-[#412817] dark:text-[#d3c3bb] hover:underline transition-all" href="#">Privacy</a>
+<a class="font-serif text-sm italic text-[#412817] dark:text-[#d3c3bb] hover:underline transition-all" href="#">Terms</a>
+</div>
+<div class="mt-8 md:mt-0 flex gap-6">
+<span class="material-symbols-outlined text-[#412817] dark:text-[#fcf9f4]">language</span>
+<span class="material-symbols-outlined text-[#412817] dark:text-[#fcf9f4]">eco</span>
+</div>
+</div>
+</footer>
+</body></html>

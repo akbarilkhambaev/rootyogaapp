@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#382d16",
+                    "surface-variant": "#e5e2dd",
+                    "surface-container": "#f0ede8",
+                    "outline-variant": "#d3c3bb",
+                    "secondary-fixed-dim": "#b9cda4",
+                    "on-error-container": "#93000a",
+                    "surface-dim": "#dcdad5",
+                    "on-tertiary": "#ffffff",
+                    "on-background": "#1c1c19",
+                    "inverse-primary": "#e7bea5",
+                    "primary-fixed-dim": "#e7bea5",
+                    "on-tertiary-fixed-variant": "#52452c",
+                    "on-secondary-container": "#576846",
+                    "tertiary-container": "#50432a",
+                    "primary-fixed": "#ffdcc6",
+                    "on-error": "#ffffff",
+                    "on-secondary-fixed-variant": "#3b4c2c",
+                    "tertiary-fixed-dim": "#d7c4a3",
+                    "primary": "#412817",
+                    "surface-tint": "#775843",
+                    "surface-container-highest": "#e5e2dd",
+                    "surface": "#fcf9f4",
+                    "secondary": "#526442",
+                    "inverse-on-surface": "#f3f0eb",
+                    "on-tertiary-container": "#c2b090",
+                    "on-primary": "#ffffff",
+                    "inverse-surface": "#31302d",
+                    "on-primary-fixed-variant": "#5d412d",
+                    "error-container": "#ffdad6",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-bright": "#fcf9f4",
+                    "secondary-container": "#d2e6bc",
+                    "background": "#fcf9f4",
+                    "on-secondary": "#ffffff",
+                    "surface-container-low": "#f6f3ee",
+                    "outline": "#82746d",
+                    "tertiary-fixed": "#f4e0be",
+                    "error": "#ba1a1a",
+                    "on-surface-variant": "#50453e",
+                    "on-surface": "#1c1c19",
+                    "on-primary-container": "#d1aa91",
+                    "on-primary-fixed": "#2c1607",
+                    "secondary-fixed": "#d5e9bf",
+                    "primary-container": "#5a3e2b",
+                    "on-secondary-fixed": "#111f05",
+                    "surface-container-high": "#ebe8e3",
+                    "on-tertiary-fixed": "#241a05"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        h1, h2, h3, .serif { font-family: 'Noto Serif', serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-secondary-container">
+<!-- TopNavBar (Shared Component JSON Mapping) -->
+<header class="w-full top-0 sticky z-50 bg-[#fcf9f4] dark:bg-[#1c1c19] border-none">
+<nav class="flex justify-between items-center w-full px-12 py-6 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-12">
+<a class="text-2xl font-serif font-bold text-[#412817] dark:text-[#fcf9f4] italic" href="#">Root Yoga</a>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-serif text-lg tracking-tight text-[#412817] dark:text-[#ffffff] border-b-2 border-[#412817] dark:border-[#fcf9f4] pb-1 font-bold transition-colors duration-300" href="#">Home</a>
+<a class="font-serif text-lg tracking-tight text-[#5a3e2b] dark:text-[#d3c3bb] opacity-80 hover:text-[#412817] dark:hover:text-[#ffffff] transition-colors duration-300" href="#">Practice</a>
+<a class="font-serif text-lg tracking-tight text-[#5a3e2b] dark:text-[#d3c3bb] opacity-80 hover:text-[#412817] dark:hover:text-[#ffffff] transition-colors duration-300" href="#">Recipes</a>
+<a class="font-serif text-lg tracking-tight text-[#5a3e2b] dark:text-[#d3c3bb] opacity-80 hover:text-[#412817] dark:hover:text-[#ffffff] transition-colors duration-300" href="#">Profile</a>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden lg:flex items-center bg-surface-container px-4 py-2 rounded-full border-none">
+<span class="material-symbols-outlined text-on-surface-variant text-xl">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm font-label ml-2" placeholder="Search..." type="text"/>
+</div>
+<button class="material-symbols-outlined text-primary hover:opacity-70 transition-opacity" data-icon="settings">settings</button>
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-highest">
+<img alt="User profile photo" data-alt="close-up portrait of a woman with a serene expression, soft natural lighting, editorial photography style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzLMTRffa-Oq77NfQkTEbNMyWOMTyD28d5J0GtIH0J98efg4U0z8D9GXmWRdBYmoLFwRpFNqomdx4qYgRvYxdbelTxt8Vs5r6ugFykYv02okWutXzlPD0VyvAzd8_3R4XCrpz9A9kzQTQJ9Flo_7JpmA0jKLYw9-ROwoVzFQbJvrLmSyborlQnF5Npr3vm0DQzHXP5sFVTOnZs50cdgWLBKlkCQaCcuEFn4ZKSJpb1g86nqNqARLguBJO_kw18UJhkvZ3EK6ecK32C"/>
+</div>
+</div>
+</nav>
+</header>
+<main class="max-w-screen-2xl mx-auto px-6 md:px-12 py-8 space-y-24">
+<!-- Hero: Practice for you today -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-5 space-y-8 order-2 lg:order-1">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-bold uppercase tracking-widest">
+                    Today's Intent
+                </div>
+<h1 class="text-5xl md:text-7xl font-headline font-bold text-primary leading-[1.1] tracking-tight">
+                    Practice for you <br/><span class="italic text-secondary">today.</span>
+</h1>
+<p class="text-lg md:text-xl text-on-surface-variant max-w-md font-body leading-relaxed">
+                    A 30-minute grounding flow designed to anchor your energy and restore inner balance.
+                </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="bg-primary text-on-primary px-10 py-4 rounded-full font-bold text-lg hover:bg-primary-container transition-all flex items-center gap-3">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+                        Begin Practice
+                    </button>
+<button class="text-primary px-8 py-4 rounded-full font-bold text-lg hover:bg-surface-container-low transition-all">
+                        View Details
+                    </button>
+</div>
+</div>
+<div class="lg:col-span-7 order-1 lg:order-2">
+<div class="relative rounded-[2rem] overflow-hidden aspect-[16/10] bg-surface-container-low group shadow-xl">
+<img alt="Practice cover" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Woman practicing yoga on a mat in a minimalist sun-drenched studio with organic textures and soft morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9KRa3aqFuOc2k1GFvjE7fjHFuKykdRt2OLTtHq36ts-8Vo7yTQYNrAFe2SyaQBwzPX5ruo1O9TKHOYidvoL8L1s6hkTnUEFwSdAQLAv8isYE0IF9ewVKhxm82l36aTZZUNKSn6YuKc3OppKBLkqu5J96v0GyrFY41Hh9KXM2SVvFMER27e8fOimjiaS91bhv4hYdUYDYt9wHCRWVU1zkFJ1eI0yb2XQiNHQTCEuqU6_-PGQ4v6zL8j_hvkrPjPLAHRp4-GQSjdlE4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent opacity-60"></div>
+<div class="absolute bottom-8 right-8">
+<div class="w-16 h-16 rounded-full bg-white/20 backdrop-blur-xl flex items-center justify-center border border-white/30">
+<span class="material-symbols-outlined text-white text-3xl">fullscreen</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Explore Styles: Bento Grid / Asymmetric -->
+<section class="space-y-12">
+<div class="flex items-end justify-between">
+<div class="space-y-2">
+<h2 class="text-4xl font-headline font-bold text-primary">Explore Styles</h2>
+<p class="text-on-surface-variant font-body">Find the movement that speaks to your spirit.</p>
+</div>
+<button class="text-primary font-bold border-b border-primary pb-1 hover:text-secondary hover:border-secondary transition-colors">View All</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<!-- Style 1: Hatha -->
+<div class="md:col-span-2 relative h-80 rounded-3xl overflow-hidden group bg-surface-container-high">
+<img class="w-full h-full object-cover grayscale-[0.2] transition-transform duration-700 group-hover:scale-110" data-alt="Zen yoga practice with soft incense smoke and wooden interior background, warm neutral tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDH9VxRobwQ4M257rpHDQS5U6BJRU1U6aeY1Vlgxz9GpOplBohZzlkcTgbpJjQQeTQIiTal3HBz9tWMP_G5qXdSQjjpGBb9EILWOqiD-19_p7Xm_Lg4dD7oHjTRH6hNk06PxD0p9bDnmSjmh3LDXTZKrHz-p96fFtvgzwf-PTJPlEdCfImGGJSJkTvFqP3QmYkUor1WKdXN_PJvsP_9CcwUnVweEDRTdbv_YxMaT3OjQ8LhtRq0pa1A8uBH0YZJ9mj3OMFVd1-TfOhD"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 space-y-2">
+<h3 class="text-3xl font-headline text-white font-bold">Hatha</h3>
+<p class="text-white/80 font-body text-sm max-w-xs">Traditional postures held for longer to build stability and mental focus.</p>
+</div>
+</div>
+<!-- Style 2: Vinyasa -->
+<div class="relative h-80 rounded-3xl overflow-hidden group bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Dynamic yoga movement showing a woman in motion flow against a soft pastel backdrop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9E4IH31R3NDpvB6qorYBHOyVxrozVMzI4BVs1Hd3NdPPf6llGBuYkfREVSb-VC88statEoUuSssn0X90Nq2HJ1K5BCXVF1vRrnNvLMMkQg0j5ATh6jx701LFIi_UjuM37GmZNnOWiKiYP3FehOpdGQog_wzbh13oCCGQ_JZ8e0jFiQbLpD-JRRF9sbTJ8fDmoZI2lEZHTZP7hsd5OT9u9I9SY769Fago1PiMie34dCRqBrfBcO1F09GM0pdgguLzAxTPoxI-Uutvp"/>
+<div class="absolute inset-0 bg-gradient-to-t from-secondary/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8">
+<h3 class="text-2xl font-headline text-white font-bold">Vinyasa</h3>
+</div>
+</div>
+<!-- Style 3: Power -->
+<div class="relative h-80 rounded-3xl overflow-hidden group bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Strong yoga pose exhibiting strength and athletic balance in a minimal architectural setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRVN-0wfl7LrHQ7H4MfWIybQUyKftffWUA440NGhr0zCID83nkNTN0mmLukFC7KPGIfhB28Alm6-MzeX_cqbvV7qEeoAbrA0tpi6COBpdiHx09xQVhCDKxoIvZsFCJ2DEfvtoMgxKeMi-CS-XJLz1lvOYJJxBYB8pvi51q7g5pVlDQvTgtbBDjgBy80cO5IoDlDI-u_j7PP0CjC75e_o-8P5UZlIjH-jJkhbGXL411qYeUOTuy2QYeUDM68f15SbalEThuOZvI6Pew"/>
+<div class="absolute inset-0 bg-gradient-to-t from-tertiary/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8">
+<h3 class="text-2xl font-headline text-white font-bold">Power</h3>
+</div>
+</div>
+<!-- Style 4: Prenatal -->
+<div class="md:col-span-4 relative h-64 rounded-3xl overflow-hidden group bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Gentle prenatal yoga session with soft linen textures and calming earth tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFUMdhjH4CJVx2StDJj3xU6LpdURJ0GOgPMfltfJ2Ieowtds0Lf5rbbCTgypQaia92LpKlOYXdeVzNLXjb4DTD016Ld-Z4iK9GTr-3U_neuS5hOw1_i89iU-0Xbp1unFIc6xFYi4_-Pw1ZIlyHnQevmnsPqjCf_ZW_OGgzyXEMvWKNb6ukaX9F3-IWxiKvxSV2wn0Q2xM2nnaUob2cEpmHqwQdqM74_D2MvyqPQ_-8i95gmGbSgpxO6QXW_-vZd8fZNqDoC8fNXx6d"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary-container/90 via-primary-container/40 to-transparent"></div>
+<div class="absolute inset-0 flex flex-col justify-center px-12 space-y-2">
+<h3 class="text-3xl font-headline text-white font-bold">Prenatal</h3>
+<p class="text-white/80 font-body text-base max-w-sm">Nurturing practices for every stage of motherhood.</p>
+<a class="inline-flex items-center gap-2 text-white font-bold group/link" href="#">
+                            Explore Prenatal
+                            <span class="material-symbols-outlined transition-transform group-hover/link:translate-x-1">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Continue Watching: Horizontal Scroll -->
+<section class="space-y-8">
+<div class="flex items-center justify-between">
+<h2 class="text-3xl font-headline font-bold text-primary">Continue Watching</h2>
+</div>
+<div class="flex gap-8 overflow-x-auto hide-scrollbar pb-8 -mx-4 px-4 snap-x">
+<div class="flex-none w-72 md:w-80 snap-start space-y-4">
+<div class="relative aspect-video rounded-2xl overflow-hidden bg-surface-container-high">
+<img alt="Video thumbnail" class="w-full h-full object-cover" data-alt="Close-up of hands in prayer position during yoga practice, soft golden hour glow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyVUSb-ARNQy6qOq8YRN25wCVLv2VJmgKpEfIJcVPmJ2j6n3Hi6uP_AGb6622vhF7ZO5F18QitN1j7X-dlwjHXoZlUtk9OhxDHt-PH2NApvizcOPT5p0UbnHOTJA6F28XQIVt3FXn0ejakakCpWHmT_oxu6CYVncdplcbL5H97k2FfJSWHACasM2890tlJkVo5TbNlZQl4bRoQHeBU8pTkqPJ1nq7R11kuRCrQ91GFzElHKhR1PRVhD0JHUcIND3C8d_3FgzdIQxrm"/>
+<div class="absolute bottom-0 left-0 w-full h-1 bg-surface-container">
+<div class="h-full bg-secondary w-3/4"></div>
+</div>
+</div>
+<div class="space-y-1">
+<p class="text-xs font-bold text-secondary uppercase tracking-widest">Morning Ritual</p>
+<h4 class="text-xl font-headline font-bold text-primary">Awaken Your Spine</h4>
+<p class="text-sm text-on-surface-variant">12 mins remaining</p>
+</div>
+</div>
+<div class="flex-none w-72 md:w-80 snap-start space-y-4">
+<div class="relative aspect-video rounded-2xl overflow-hidden bg-surface-container-high">
+<img alt="Video thumbnail" class="w-full h-full object-cover" data-alt="Yoga practitioner in a peaceful outdoor setting at dawn, soft diffused light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8kPjbmygf5FFmGA4_Am4Xt8_MEQDVTg4vlxuvCuL_3-KCF5DPRecdXJNNqCJDl_5ahUIsKlZbUOVRZcCAtMc1ODLItngK9IVbvGVXHOaYDLzbhulVJnE127PfgYq2K7FFdCJcQ9PxagF26M9KfgbyfKDxeqRM7RoCfTQq5HAaH5FzRnMx3BcgZG8eLh4KkuJPgHgDDL64wYaVjhW7pOaaD4puUqXB0Ny4VcaSoPYMnW2dBfWQ6eY42fik4brqnZqHN7rqyzdj5vCB"/>
+<div class="absolute bottom-0 left-0 w-full h-1 bg-surface-container">
+<div class="h-full bg-secondary w-1/4"></div>
+</div>
+</div>
+<div class="space-y-1">
+<p class="text-xs font-bold text-secondary uppercase tracking-widest">Restorative</p>
+<h4 class="text-xl font-headline font-bold text-primary">Deep Sleep Release</h4>
+<p class="text-sm text-on-surface-variant">25 mins remaining</p>
+</div>
+</div>
+<div class="flex-none w-72 md:w-80 snap-start space-y-4">
+<div class="relative aspect-video rounded-2xl overflow-hidden bg-surface-container-high">
+<img alt="Video thumbnail" class="w-full h-full object-cover" data-alt="Yoga mat and blocks on a wooden floor in a minimalist studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5kk63-VlF4YdOg0A0Er4OcelgbGJvXCgiruEYLtn4HUPTYqn4O35yOKQmJzVE2tCBXdOhxAdNjVjF6dEHrz3M3JZLItIw0JbgiBjFMqY9Zb51T5G6Ub3KdjL5mch2wKs0DkGGfXTfSEpFk_gNL9gewg2a6PhtCFzwDf8mw57sKDagR9S3wDx1obuqGrqS-KGVM8bYxw6Pj4C3FhUv83J1LXtrcfueLlf58fMmeGHIfVt0obbpOz9XLLx_azPWZpHVRg__cr2C6CMj"/>
+<div class="absolute bottom-0 left-0 w-full h-1 bg-surface-container">
+<div class="h-full bg-secondary w-1/2"></div>
+</div>
+</div>
+<div class="space-y-1">
+<p class="text-xs font-bold text-secondary uppercase tracking-widest">Core Strength</p>
+<h4 class="text-xl font-headline font-bold text-primary">Pillar of Power</h4>
+<p class="text-sm text-on-surface-variant">15 mins remaining</p>
+</div>
+</div>
+</div>
+</section>
+<!-- New in Recipes -->
+<section class="space-y-12">
+<div class="flex items-center justify-between">
+<div class="space-y-2">
+<h2 class="text-3xl font-headline font-bold text-primary">Nourish</h2>
+<p class="text-on-surface-variant font-body">Mindful meals to complement your practice.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="space-y-6 group cursor-pointer">
+<div class="rounded-[2.5rem] overflow-hidden aspect-[4/5] bg-surface-container-low">
+<img alt="Recipe" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="overhead shot of a vibrant green smoothie bowl with fresh berries, seeds, and edible flowers on a rustic table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhGF-8rSqaHWL0cKCgE4LzuW5NNsAeQy04T2ldRSM97d4wzqB5P5-V5C9kd6VKjtfsYC6q8OEZfphStmC4TDSptwVAT53JG_sm356LYhK8m38_gdTZHE3XETT7SwHypb8lF5KPmEAwMvXpwn-Ga7_nQiWgnN7adFpgx3t9BOgVIi8TUUio6-qns380sQe7oRptSmInrr-EioiAcqXJMNrMVUWJxJMovr1Xg0KTMFOj_RUUQFJYCPzvsBQQPmRHgU-6FCQxz3gAMOZG"/>
+</div>
+<div class="space-y-3 px-2">
+<div class="flex items-center gap-3 text-secondary">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span class="text-xs font-bold uppercase tracking-widest">15 Min • Easy</span>
+</div>
+<h4 class="text-2xl font-headline font-bold text-primary group-hover:text-secondary transition-colors">Radiant Green Smoothie Bowl</h4>
+</div>
+</div>
+<div class="space-y-6 group cursor-pointer pt-12 md:pt-24">
+<div class="rounded-[2.5rem] overflow-hidden aspect-[4/5] bg-surface-container-low">
+<img alt="Recipe" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="Fresh mediterranean salad with chickpeas, cherry tomatoes, and olives in a ceramic bowl with soft natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCN0M39QNTNNgOzTbdoIwLPwnuiUhRpfycn7h0lFTZm2veLLzFYWkCaEHTKkysvbie2udjpnJXGUJHGBqKa9WgGKpDQVIWjAPCyvrodCuZesrhU61rx02ZTuKZaWjsIqvHFLUqdB80Xcl6Hl4CadMpUhzHyGJx8R1d1I06Twe4Cg2-dSdOuYtROnaQJl5zDZRaIuQ3y-AFRKm5TsuTm4xjrKjnUGdtqTOs9br1XeAGmrHrbCSj8B6N7mxX9ym2-U_8zCEJl5L0yPy4C"/>
+</div>
+<div class="space-y-3 px-2">
+<div class="flex items-center gap-3 text-secondary">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span class="text-xs font-bold uppercase tracking-widest">25 Min • Medium</span>
+</div>
+<h4 class="text-2xl font-headline font-bold text-primary group-hover:text-secondary transition-colors">Warm Quinoa &amp; Root Earth Salad</h4>
+</div>
+</div>
+<div class="space-y-6 group cursor-pointer">
+<div class="rounded-[2.5rem] overflow-hidden aspect-[4/5] bg-surface-container-low">
+<img alt="Recipe" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="Herbal tea being poured into a ceramic mug with steam rising, surrounded by dried herbs and flowers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZdjZ89FYJCvqg-5qd0OmSlKVBAtZgEyRncFPxbp5ZFyVAihB-cpZ4gk-aZ6EjBeR2tZ-tIpY3b8RyJcT3cUM9wdziHrk9hghV690VotRGliSg72wrjg9u_cUIKbsK1e-gGRVDHh5o5-fn5UKVSHFKtq0EGuHtffITUjpj8zQXzbb_LaATBhj5Ey8EPSzb8pFw8WIFSQjeOgz0kkSwguekjhzbA0fWo9P2Q_MeEJBxapoiXfoU7Ye0MCWQOBErYTKLe4PpOu4v-Eih"/>
+</div>
+<div class="space-y-3 px-2">
+<div class="flex items-center gap-3 text-secondary">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span class="text-xs font-bold uppercase tracking-widest">10 Min • Easy</span>
+</div>
+<h4 class="text-2xl font-headline font-bold text-primary group-hover:text-secondary transition-colors">Nightfall Lavender &amp; Tulsi Infusion</h4>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer (Shared Component JSON Mapping) -->
+<footer class="w-full mt-auto bg-[#f6f3ee] dark:bg-[#151513]">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 w-full max-w-screen-2xl mx-auto">
+<div class="space-y-4 mb-8 md:mb-0">
+<span class="font-serif font-black text-[#412817] dark:text-[#fcf9f4] text-3xl italic">Root Yoga</span>
+<p class="font-serif text-sm italic text-[#412817] dark:text-[#d3c3bb]">© 2024 Root Yoga. A Sacred Space for Practice.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-10">
+<a class="font-serif text-sm italic text-[#412817] dark:text-[#d3c3bb] hover:underline transition-all" href="#">Journal</a>
+<a class="font-serif text-sm italic text-[#412817] dark:text-[#d3c3bb] hover:underline transition-all" href="#">Our Philosophy</a>
+<a class="font-serif text-sm italic text-[#412817] dark:text-[#d3c3bb] hover:underline transition-all" href="#">Privacy</a>
+<a class="font-serif text-sm italic text-[#412817] dark:text-[#d3c3bb] hover:underline transition-all" href="#">Terms</a>
+</div>
+<div class="flex gap-6 mt-8 md:mt-0">
+<span class="material-symbols-outlined text-[#412817] dark:text-[#d3c3bb] cursor-pointer hover:opacity-60 transition-opacity">language</span>
+<span class="material-symbols-outlined text-[#412817] dark:text-[#d3c3bb] cursor-pointer hover:opacity-60 transition-opacity">favorite</span>
+<span class="material-symbols-outlined text-[#412817] dark:text-[#d3c3bb] cursor-pointer hover:opacity-60 transition-opacity">share</span>
+</div>
+</div>
+</footer>
+</body></html>
